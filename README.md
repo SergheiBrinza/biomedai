@@ -6,6 +6,8 @@
 
 ---
 
+*Source code is kept private and is available on request.*
+
 ### At a glance
 
 ```
